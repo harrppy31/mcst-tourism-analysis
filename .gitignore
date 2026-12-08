@@ -219,3 +219,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 신한카드 데이터 기반 산출물 (보안서약에 따라 저장소에서 제외)
+outputs/tables/tab2_7_*
+outputs/tables/tab3_2_*
+outputs/tables/tab3_3_*
+outputs/tables/tab3_4_*
+outputs/tables/tabA_country_mapping.csv
+outputs/figures/fig2_7_*
+outputs/figures/fig3_2_*
+outputs/figures/fig3_3_*
